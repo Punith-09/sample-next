@@ -1,0 +1,7 @@
+.userdata div{
+background-color: rgb(221, 221, 221);
+border-radius: 5px;
+box-shadow: 3px 3px 5px black;
+margin: 10px;
+padding: 10px;
+}
